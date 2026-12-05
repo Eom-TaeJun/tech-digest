@@ -1,0 +1,812 @@
+{
+  "date": "2026-12-05",
+  "results": {
+    "model_release_official_watch": {
+      "id": "model_release_official_watch",
+      "title": "공식 모델 릴리즈 체크 — 최신 버전/날짜 확인",
+      "query": "Official sources direct fetch",
+      "answer": "Verified official model releases from configured vendor pages:\n\n- **OpenAI — gpt-6.2-sol-healthcare** | latest known official release outside lookback: **2026-11-02** | source: https://api.openai.com/v1/models\n\nUse these official releases as source of truth for latest model/version names. Treat later benchmark chatter and third-party recaps separately.",
+      "citations": [
+        "https://api.openai.com/v1/models"
+      ],
+      "model": "direct-official-fetch",
+      "recency": "week",
+      "evidence": {
+        "domains": [
+          "api.openai.com"
+        ],
+        "community_source_count": 0,
+        "official_source_count": 1,
+        "other_source_count": 0,
+        "has_direct_community_sources": false,
+        "has_official_sources": true
+      },
+      "usage": {},
+      "source": "official-direct"
+    },
+    "community_practice_signals": {
+      "id": "community_practice_signals",
+      "title": "직접 커뮤니티 방법론 신호",
+      "query": "Direct GitHub/GitHub Discussions signals for AI engineering methodologies",
+      "answer": "Direct practice/methodology signals from GitHub repos and GitHub Discussions.\n\n### Model Context Protocol\n- Tracked queries: Model Context Protocol, MCP, mcp\n- Signal counts: GitHub repos=3, GitHub Discussions=3\n- Repo: morluto/rea | stars=489720 | velocity=2082.4★/day | https://github.com/morluto/rea\n- GitHub Discussions: Welcome to Nexus Discussions | repo=ysunyang4/Nexus | comments=3 | upvotes=1 | https://github.com/ysunyang4/Nexus/discussions/11\n\n### Harness Engineering\n- Tracked queries: agent harness, eval harness, coding harness, test harness\n- Signal counts: GitHub repos=3, GitHub Discussions=3\n- Repo: affaan-m/ECC | stars=316664 | velocity=986.0★/day | https://github.com/affaan-m/ECC\n- GitHub Discussions: L-goldbach-cut-369a7ef54fc51f740f18db80 — ψ 0.94√x 上界 [1e10,1e15]：15 行 Büthe 表即可闭合，但证书无法自行生成 | repo=CGandGameEngineLearner/goldbach-proofs | comments=2 | upvotes=1 | https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/7565\n\n### AI Agent Skills\n- Tracked queries: agent skills, claude code skill, codex skill, subagents\n- Signal counts: GitHub repos=3, GitHub Discussions=3\n- Repo: obra/superpowers | stars=332910 | velocity=790.0★/day | https://github.com/obra/superpowers\n- GitHub Discussions: 💡 OTel Observability for Claude and AGY Agent Sessions: Skill-Behavior Analytics on Azure or AWS | repo=combsmith/.github-private | comments=5 | upvotes=1 | https://github.com/combsmith/.github-private/discussions/2695\n\n### AGENTS.md / CLAUDE.md Patterns\n- Tracked queries: AGENTS.md, CLAUDE.md, agents md, claude md\n- Signal counts: GitHub repos=3, GitHub Discussions=3\n- Repo: itsthecsguy/ratchet | stars=393 | velocity=55.6★/day | https://github.com/itsthecsguy/ratchet\n- GitHub Discussions: Contributors team: who works on what (macOS, Linux, Goggles 2 / Integra, N3) | repo=AndriiShramko/shramko-goggles-link | comments=20 | upvotes=2 | https://github.com/AndriiShramko/shramko-goggles-link/discussions/10",
+      "citations": [
+        "https://github.com/morluto/rea",
+        "https://github.com/ysunyang4/Nexus/discussions/11",
+        "https://github.com/affaan-m/ECC",
+        "https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/7565",
+        "https://github.com/obra/superpowers",
+        "https://github.com/combsmith/.github-private/discussions/2695",
+        "https://github.com/itsthecsguy/ratchet",
+        "https://github.com/AndriiShramko/shramko-goggles-link/discussions/10"
+      ],
+      "model": "direct-practice-fetch",
+      "recency": "week",
+      "evidence": {
+        "domains": [
+          "github.com"
+        ],
+        "community_source_count": 24,
+        "official_source_count": 0,
+        "has_direct_community_sources": true,
+        "has_official_sources": false
+      },
+      "usage": {},
+      "source": "direct-practice"
+    },
+    "model_new_release": {
+      "id": "model_new_release",
+      "title": "신규 모델 릴리즈 — 커뮤니티 즉각 반응",
+      "query": "Direct community fetch from GitHub Discussions",
+      "answer": "Direct community reactions collected from GitHub Discussions.\n\nUse this direct community list for first-impression evidence. If counts are low, state that reaction coverage is weak.",
+      "citations": [],
+      "model": "direct-community-fetch",
+      "recency": "week",
+      "evidence": {
+        "domains": [],
+        "community_source_count": 0,
+        "official_source_count": 0,
+        "has_direct_community_sources": false,
+        "has_official_sources": false
+      },
+      "usage": {},
+      "source": "direct-community"
+    }
+  },
+  "official_releases": [
+    {
+      "company": "OpenAI",
+      "model": "gpt-6.2-sol-healthcare",
+      "released_at": "2026-11-02",
+      "source_url": "https://api.openai.com/v1/models",
+      "note": "Official OpenAI models API listing"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 8015,
+      "forks": 655,
+      "language": "Rust",
+      "url": "https://github.com/wrong-nebula/forma",
+      "created_at": "2026-12-02T18:09:07Z",
+      "days_old": 2.4,
+      "star_velocity": 3273.2,
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ]
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "stars": 3306,
+      "forks": 202,
+      "language": "C++",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "created_at": "2026-12-02T08:36:55Z",
+      "days_old": 2.8,
+      "star_velocity": 1161.6,
+      "topics": []
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "stars": 1454,
+      "forks": 152,
+      "language": "Python",
+      "url": "https://github.com/luka0x12/Lyra",
+      "created_at": "2026-12-02T20:52:39Z",
+      "days_old": 2.3,
+      "star_velocity": 622.7,
+      "topics": []
+    },
+    {
+      "name": "MiniMax-AI/MiniMax-M4",
+      "description": "",
+      "stars": 929,
+      "forks": 34,
+      "language": "Unknown",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "created_at": "2026-12-03T07:05:26Z",
+      "days_old": 1.9,
+      "star_velocity": 486.5,
+      "topics": []
+    },
+    {
+      "name": "RX-003/g1-multiline-research",
+      "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "stars": 759,
+      "forks": 372,
+      "language": "Python",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "created_at": "2026-12-03T15:07:52Z",
+      "days_old": 1.6,
+      "star_velocity": 482.0,
+      "topics": []
+    }
+  ],
+  "trending_ranked": {
+    "daily_top5": [
+      {
+        "name": "FuchsiaLarva/jenny-mod-legacy-archive",
+        "stars": 54,
+        "star_velocity": 540.0,
+        "url": "https://github.com/FuchsiaLarva/jenny-mod-legacy-archive",
+        "description": "Jenny Mod legacy archive for Minecraft Java Edition. All characters, updated Forge compatibility, and working files for 1.18 - 1.21.11.",
+        "language": "Java",
+        "created_at": "2026-12-05T04:13:06Z"
+      },
+      {
+        "name": "vercel-labs/tui",
+        "stars": 74,
+        "star_velocity": 530.7,
+        "url": "https://github.com/vercel-labs/tui",
+        "description": "Fast terminal apps in TypeScript, compiled to native",
+        "language": "TypeScript",
+        "created_at": "2026-12-05T01:34:25Z"
+      },
+      {
+        "name": "mgram-web/monetizaciya-telegram-bota",
+        "stars": 11,
+        "star_velocity": 109.8,
+        "url": "https://github.com/mgram-web/monetizaciya-telegram-bota",
+        "description": "Монетизация Telegram-бота: обязательная подписка (задания спонсоров) и показы рекламы для aiogram 3 в одном файле. 70% владельцу. Тесты, CI, MIT.",
+        "language": "Python",
+        "created_at": "2026-12-05T02:30:58Z"
+      }
+    ],
+    "weekly_top5": [
+      {
+        "name": "sarvarbekabdupattoyev/dictator-win",
+        "stars": 753,
+        "star_velocity": 436.9,
+        "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+        "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+        "language": "Python",
+        "created_at": "2026-12-03T11:33:09Z"
+      },
+      {
+        "name": "paipiange/uncensored-nsfw-ai-zh",
+        "stars": 1224,
+        "star_velocity": 329.4,
+        "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+        "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+        "language": "HTML",
+        "created_at": "2026-12-01T11:45:03Z"
+      },
+      {
+        "name": "Wangdev0/ebti",
+        "stars": 1161,
+        "star_velocity": 256.3,
+        "url": "https://github.com/Wangdev0/ebti",
+        "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+        "language": "TypeScript",
+        "created_at": "2026-11-30T16:12:36Z"
+      },
+      {
+        "name": "seeARMS/keystone",
+        "stars": 755,
+        "star_velocity": 223.0,
+        "url": "https://github.com/seeARMS/keystone",
+        "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+        "language": "Python",
+        "created_at": "2026-12-01T19:40:17Z"
+      },
+      {
+        "name": "EchoStretch/kstuff-ng",
+        "stars": 1118,
+        "star_velocity": 218.1,
+        "url": "https://github.com/EchoStretch/kstuff-ng",
+        "description": "",
+        "language": "C",
+        "created_at": "2026-11-30T01:52:39Z"
+      }
+    ],
+    "excluded_yesterday_count": 10
+  },
+  "practice_signals": {
+    "groups": [
+      {
+        "id": "modelcontextprotocol",
+        "label": "Model Context Protocol",
+        "terms": [
+          "Model Context Protocol",
+          "MCP",
+          "mcp"
+        ],
+        "source": "dynamic",
+        "discovery_score": 6706.7,
+        "github_repos": [
+          {
+            "source": "github_repo",
+            "term": "MCP",
+            "group_id": "modelcontextprotocol",
+            "name": "morluto/rea",
+            "title": "morluto/rea",
+            "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
+            "url": "https://github.com/morluto/rea",
+            "stars": 489720,
+            "forks": 118340,
+            "topics": [
+              "agent-skills",
+              "ai",
+              "android",
+              "claude-code",
+              "cli",
+              "cpp",
+              "dsh-plugin",
+              "html",
+              "java",
+              "javascript",
+              "linux",
+              "mcp",
+              "nodejs",
+              "python",
+              "rea",
+              "react",
+              "rust",
+              "security",
+              "touhou",
+              "typescript"
+            ],
+            "created_at": "2026-04-14T00:51:32Z",
+            "updated_at": "2026-12-05T04:54:12Z",
+            "star_velocity": 2082.4
+          },
+          {
+            "source": "github_repo",
+            "term": "MCP",
+            "group_id": "modelcontextprotocol",
+            "name": "affaan-m/ECC",
+            "title": "affaan-m/ECC",
+            "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+            "url": "https://github.com/affaan-m/ECC",
+            "stars": 316664,
+            "forks": 46373,
+            "topics": [
+              "ai-agents",
+              "anthropic",
+              "claude",
+              "claude-code",
+              "developer-tools",
+              "llm",
+              "mcp",
+              "productivity"
+            ],
+            "created_at": "2026-01-18T00:51:51Z",
+            "updated_at": "2026-12-05T04:54:47Z",
+            "star_velocity": 986.0
+          },
+          {
+            "source": "github_repo",
+            "term": "MCP",
+            "group_id": "modelcontextprotocol",
+            "name": "farion1231/cc-switch",
+            "title": "farion1231/cc-switch",
+            "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+            "url": "https://github.com/farion1231/cc-switch",
+            "stars": 159214,
+            "forks": 10391,
+            "topics": [
+              "ai-tools",
+              "claude-code",
+              "codex",
+              "deepseek-harness",
+              "desktop-app",
+              "grok",
+              "grokbuild",
+              "hermes",
+              "kimi-code",
+              "mcp",
+              "open-source",
+              "opencode",
+              "pi",
+              "provider-management",
+              "rust",
+              "skills",
+              "skills-management",
+              "tauri",
+              "wsl-support"
+            ],
+            "created_at": "2025-08-04T14:16:16Z",
+            "updated_at": "2026-12-05T04:52:39Z",
+            "star_velocity": 326.5
+          }
+        ],
+        "github_discussions": [
+          {
+            "source": "github_discussion",
+            "term": "MCP",
+            "group_id": "modelcontextprotocol",
+            "title": "Welcome to Nexus Discussions",
+            "url": "https://github.com/ysunyang4/Nexus/discussions/11",
+            "repository": "ysunyang4/Nexus",
+            "comments": 3,
+            "upvotes": 1,
+            "author": "ysunyang4",
+            "created_at": "2026-12-02T10:18:27Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "MCP",
+            "group_id": "modelcontextprotocol",
+            "title": "v0.93: Local MCP server for Word tracked changes, 30s Docker demo, and first-batch bounties (¥11,000)",
+            "url": "https://github.com/AI-WorkDeck/aiworkdeck/discussions/1940",
+            "repository": "AI-WorkDeck/aiworkdeck",
+            "comments": 0,
+            "upvotes": 1,
+            "author": "zeweihan",
+            "created_at": "2026-12-05T04:50:13Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "MCP",
+            "group_id": "modelcontextprotocol",
+            "title": "Set T3CODE_THREAD_ID for Claude sessions, as for Codex",
+            "url": "https://github.com/pingdotgg/t3code/discussions/49177",
+            "repository": "pingdotgg/t3code",
+            "comments": 0,
+            "upvotes": 1,
+            "author": "creatornader",
+            "created_at": "2026-12-05T04:35:26Z"
+          }
+        ]
+      },
+      {
+        "id": "harness_engineering",
+        "label": "Harness Engineering",
+        "terms": [
+          "agent harness",
+          "eval harness",
+          "coding harness",
+          "test harness"
+        ],
+        "source": "fallback",
+        "discovery_score": 0.0,
+        "github_repos": [
+          {
+            "source": "github_repo",
+            "term": "agent harness",
+            "group_id": "harness_engineering",
+            "name": "affaan-m/ECC",
+            "title": "affaan-m/ECC",
+            "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+            "url": "https://github.com/affaan-m/ECC",
+            "stars": 316664,
+            "forks": 46373,
+            "topics": [
+              "ai-agents",
+              "anthropic",
+              "claude",
+              "claude-code",
+              "developer-tools",
+              "llm",
+              "mcp",
+              "productivity"
+            ],
+            "created_at": "2026-01-18T00:51:51Z",
+            "updated_at": "2026-12-05T04:54:47Z",
+            "star_velocity": 986.0
+          },
+          {
+            "source": "github_repo",
+            "term": "agent harness",
+            "group_id": "harness_engineering",
+            "name": "shareAI-lab/learn-claude-code",
+            "title": "shareAI-lab/learn-claude-code",
+            "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
+            "url": "https://github.com/shareAI-lab/learn-claude-code",
+            "stars": 81330,
+            "forks": 12954,
+            "topics": [
+              "agent",
+              "agent-development",
+              "ai-agent",
+              "claude",
+              "claude-code",
+              "educational",
+              "llm",
+              "python",
+              "teaching",
+              "tutorial"
+            ],
+            "created_at": "2025-06-29T15:34:15Z",
+            "updated_at": "2026-12-05T04:48:03Z",
+            "star_velocity": 155.3
+          },
+          {
+            "source": "github_repo",
+            "term": "agent harness",
+            "group_id": "harness_engineering",
+            "name": "ruvnet/ruflo",
+            "title": "ruvnet/ruflo",
+            "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+            "url": "https://github.com/ruvnet/ruflo",
+            "stars": 82876,
+            "forks": 9778,
+            "topics": [
+              "agent-memory",
+              "agent-orchestration",
+              "agentic-ai",
+              "agentic-workflow",
+              "ai-agents",
+              "autonomous-agents",
+              "claude",
+              "claude-code",
+              "codex",
+              "hnsw",
+              "mcp",
+              "mcp-server",
+              "multi-agent",
+              "multi-agent-systems",
+              "plugins",
+              "rvf",
+              "swarm",
+              "swarm-intelligence",
+              "typescript",
+              "vector-search"
+            ],
+            "created_at": "2025-06-02T21:24:20Z",
+            "updated_at": "2026-12-05T04:53:54Z",
+            "star_velocity": 150.6
+          }
+        ],
+        "github_discussions": [
+          {
+            "source": "github_discussion",
+            "term": "agent harness",
+            "group_id": "harness_engineering",
+            "title": "L-goldbach-cut-369a7ef54fc51f740f18db80 — ψ 0.94√x 上界 [1e10,1e15]：15 行 Büthe 表即可闭合，但证书无法自行生成",
+            "url": "https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/7565",
+            "repository": "CGandGameEngineLearner/goldbach-proofs",
+            "comments": 2,
+            "upvotes": 1,
+            "author": "Koishi512",
+            "created_at": "2026-12-03T01:00:33Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "eval harness",
+            "group_id": "harness_engineering",
+            "title": "Vouch request: astefanutti",
+            "url": "https://github.com/fullsend-ai/fullsend/discussions/9979",
+            "repository": "fullsend-ai/fullsend",
+            "comments": 2,
+            "upvotes": 1,
+            "author": "astefanutti",
+            "created_at": "2026-12-01T10:21:06Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "agent harness",
+            "group_id": "harness_engineering",
+            "title": "DSH Agent 使用包含多个模型的自定义连接时无法启动",
+            "url": "https://github.com/GUYI-AI/gugu/discussions/4606",
+            "repository": "GUYI-AI/gugu",
+            "comments": 1,
+            "upvotes": 2,
+            "author": "YOUYCG",
+            "created_at": "2026-12-04T12:41:10Z"
+          }
+        ]
+      },
+      {
+        "id": "agent_skills",
+        "label": "AI Agent Skills",
+        "terms": [
+          "agent skills",
+          "claude code skill",
+          "codex skill",
+          "subagents"
+        ],
+        "source": "fallback",
+        "discovery_score": 0.0,
+        "github_repos": [
+          {
+            "source": "github_repo",
+            "term": "agent skills",
+            "group_id": "agent_skills",
+            "name": "obra/superpowers",
+            "title": "obra/superpowers",
+            "description": "An agentic skills framework & software development methodology that works.",
+            "url": "https://github.com/obra/superpowers",
+            "stars": 332910,
+            "forks": 29833,
+            "topics": [
+              "ai",
+              "brainstorming",
+              "coding",
+              "obra",
+              "sdlc",
+              "skills",
+              "subagent-driven-development",
+              "superpowers"
+            ],
+            "created_at": "2025-10-09T19:45:18Z",
+            "updated_at": "2026-12-05T04:43:32Z",
+            "star_velocity": 790.0
+          },
+          {
+            "source": "github_repo",
+            "term": "agent skills",
+            "group_id": "agent_skills",
+            "name": "anthropics/skills",
+            "title": "anthropics/skills",
+            "description": "Public repository for Agent Skills",
+            "url": "https://github.com/anthropics/skills",
+            "stars": 204463,
+            "forks": 23962,
+            "topics": [
+              "agent-skills"
+            ],
+            "created_at": "2025-09-22T15:53:31Z",
+            "updated_at": "2026-12-05T04:49:50Z",
+            "star_velocity": 466.2
+          },
+          {
+            "source": "github_repo",
+            "term": "agent skills",
+            "group_id": "agent_skills",
+            "name": "tt-a1i/archify",
+            "title": "tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "url": "https://github.com/tt-a1i/archify",
+            "stars": 103412,
+            "forks": 7061,
+            "topics": [
+              "agent-skills",
+              "ai-agents",
+              "architecture-diagram",
+              "claude-code",
+              "claude-skills",
+              "code-analysis",
+              "codex",
+              "coding-agents",
+              "deepseek-harness",
+              "developer-tools",
+              "diagrams",
+              "diagrams-as-code",
+              "dsh-plugin",
+              "flowchart",
+              "llm",
+              "mermaid",
+              "opencode",
+              "software-architecture",
+              "system-design",
+              "visualization"
+            ],
+            "created_at": "2026-04-15T05:27:37Z",
+            "updated_at": "2026-12-05T04:46:19Z",
+            "star_velocity": 442.0
+          }
+        ],
+        "github_discussions": [
+          {
+            "source": "github_discussion",
+            "term": "claude code skill",
+            "group_id": "agent_skills",
+            "title": "💡 OTel Observability for Claude and AGY Agent Sessions: Skill-Behavior Analytics on Azure or AWS",
+            "url": "https://github.com/combsmith/.github-private/discussions/2695",
+            "repository": "combsmith/.github-private",
+            "comments": 5,
+            "upvotes": 1,
+            "author": "don-petry",
+            "created_at": "2026-12-05T01:41:14Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "agent skills",
+            "group_id": "agent_skills",
+            "title": "Skill Quality Report — 2026-12-05",
+            "url": "https://github.com/github/awesome-copilot/discussions/6828",
+            "repository": "github/awesome-copilot",
+            "comments": 4,
+            "upvotes": 0,
+            "author": "github-actions",
+            "created_at": "2026-12-05T03:11:05Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "agent skills",
+            "group_id": "agent_skills",
+            "title": "Deep Theming for Omarchy: a 3-tier architecture for materials, in-app animations/effects, and live reactive themes",
+            "url": "https://github.com/omacom/omarchy/discussions/21556",
+            "repository": "omacom/omarchy",
+            "comments": 3,
+            "upvotes": 1,
+            "author": "seankd3",
+            "created_at": "2026-12-03T21:30:31Z"
+          }
+        ]
+      },
+      {
+        "id": "agents_md",
+        "label": "AGENTS.md / CLAUDE.md Patterns",
+        "terms": [
+          "AGENTS.md",
+          "CLAUDE.md",
+          "agents md",
+          "claude md"
+        ],
+        "source": "fallback",
+        "discovery_score": 0.0,
+        "github_repos": [
+          {
+            "source": "github_repo",
+            "term": "CLAUDE.md",
+            "group_id": "agents_md",
+            "name": "itsthecsguy/ratchet",
+            "title": "itsthecsguy/ratchet",
+            "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+            "url": "https://github.com/itsthecsguy/ratchet",
+            "stars": 393,
+            "forks": 25,
+            "topics": [
+              "ai-agents",
+              "claude-code",
+              "cli",
+              "codex",
+              "cursor",
+              "developer-tools",
+              "linter",
+              "rust"
+            ],
+            "created_at": "2026-11-28T03:22:29Z",
+            "updated_at": "2026-12-04T18:25:13Z",
+            "star_velocity": 55.6
+          },
+          {
+            "source": "github_repo",
+            "term": "AGENTS.md",
+            "group_id": "agents_md",
+            "name": "wasp-lang/open-saas",
+            "title": "wasp-lang/open-saas",
+            "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
+            "url": "https://github.com/wasp-lang/open-saas",
+            "stars": 16539,
+            "forks": 1998,
+            "topics": [
+              "ai",
+              "authentication",
+              "aws-s3",
+              "boilerplate",
+              "chatgpt",
+              "full-stack",
+              "google-auth",
+              "hacktoberfest",
+              "nodejs",
+              "open-source",
+              "openai-api",
+              "postgresql",
+              "prisma",
+              "react",
+              "saas",
+              "saas-boilerplate",
+              "saas-starter",
+              "saas-template",
+              "typesafe",
+              "typescript"
+            ],
+            "created_at": "2023-12-01T13:54:36Z",
+            "updated_at": "2026-12-05T00:38:16Z",
+            "star_velocity": 15.0
+          },
+          {
+            "source": "github_repo",
+            "term": "AGENTS.md",
+            "group_id": "agents_md",
+            "name": "kunchenguid/backpass",
+            "title": "kunchenguid/backpass",
+            "description": "You don't write AGENTS.md. You train it with gradient descent.",
+            "url": "https://github.com/kunchenguid/backpass",
+            "stars": 1548,
+            "forks": 127,
+            "topics": [],
+            "created_at": "2026-08-21T21:12:31Z",
+            "updated_at": "2026-12-05T04:22:46Z",
+            "star_velocity": 14.7
+          }
+        ],
+        "github_discussions": [
+          {
+            "source": "github_discussion",
+            "term": "AGENTS.md",
+            "group_id": "agents_md",
+            "title": "Contributors team: who works on what (macOS, Linux, Goggles 2 / Integra, N3)",
+            "url": "https://github.com/AndriiShramko/shramko-goggles-link/discussions/10",
+            "repository": "AndriiShramko/shramko-goggles-link",
+            "comments": 20,
+            "upvotes": 2,
+            "author": "AndriiShramko",
+            "created_at": "2026-12-01T08:49:31Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "AGENTS.md",
+            "group_id": "agents_md",
+            "title": "11.0.0 - Rework of Auto-TPI, vtherm_dashboard and plugins",
+            "url": "https://github.com/jmcollin78/versatile_thermostat/discussions/2304",
+            "repository": "jmcollin78/versatile_thermostat",
+            "comments": 1,
+            "upvotes": 1,
+            "author": "jmcollin78",
+            "created_at": "2026-12-02T10:39:41Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "CLAUDE.md",
+            "group_id": "agents_md",
+            "title": "[claude-code-user-docs-review] 🔍 Claude Code User Documentation Review - 2026-12-03",
+            "url": "https://github.com/github/gh-aw/discussions/83885",
+            "repository": "github/gh-aw",
+            "comments": 1,
+            "upvotes": 0,
+            "author": "github-actions",
+            "created_at": "2026-12-03T12:51:10Z"
+          }
+        ]
+      }
+    ],
+    "configured_groups": []
+  },
+  "hackernews_trending": [
+    {
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "hn_url": "https://news.ycombinator.com/item?id=50754860",
+      "points": 844,
+      "comments": 462,
+      "author": "James_Stryker_D",
+      "created_at": "2026-12-04T00:55:48Z",
+      "score": 1768
+    },
+    {
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "hn_url": "https://news.ycombinator.com/item?id=50763084",
+      "points": 172,
+      "comments": 103,
+      "author": "dimonomid",
+      "created_at": "2026-12-04T16:33:53Z",
+      "score": 378
+    },
+    {
+      "title": "Ask HN: Should kids today learn programming or jump to directing agents",
+      "url": "https://news.ycombinator.com/item?id=50734479",
+      "hn_url": "https://news.ycombinator.com/item?id=50734479",
+      "points": 40,
+      "comments": 50,
+      "author": "ripvanwinkle",
+      "created_at": "2026-12-02T19:26:07Z",
+      "score": 140
+    }
+  ],
+  "community_release_reactions": {}
+}
