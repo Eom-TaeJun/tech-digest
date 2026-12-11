@@ -1,0 +1,852 @@
+{
+  "date": "2026-12-11",
+  "results": {
+    "model_release_official_watch": {
+      "id": "model_release_official_watch",
+      "title": "공식 모델 릴리즈 체크 — 최신 버전/날짜 확인",
+      "query": "Official sources direct fetch",
+      "answer": "Verified official model releases from configured vendor pages:\n\n- **OpenAI — gpt-6.2-sol-healthcare** | latest known official release outside lookback: **2026-11-02** | source: https://api.openai.com/v1/models\n\nUse these official releases as source of truth for latest model/version names. Treat later benchmark chatter and third-party recaps separately.",
+      "citations": [
+        "https://api.openai.com/v1/models"
+      ],
+      "model": "direct-official-fetch",
+      "recency": "week",
+      "evidence": {
+        "domains": [
+          "api.openai.com"
+        ],
+        "community_source_count": 0,
+        "official_source_count": 1,
+        "other_source_count": 0,
+        "has_direct_community_sources": false,
+        "has_official_sources": true
+      },
+      "usage": {},
+      "source": "official-direct"
+    },
+    "community_practice_signals": {
+      "id": "community_practice_signals",
+      "title": "직접 커뮤니티 방법론 신호",
+      "query": "Direct GitHub/GitHub Discussions signals for AI engineering methodologies",
+      "answer": "Direct practice/methodology signals from GitHub repos and GitHub Discussions.\n\n### Harness Engineering\n- Tracked queries: agent harness, eval harness, coding harness, test harness\n- Signal counts: GitHub repos=3, GitHub Discussions=3\n- Repo: affaan-m/ECC | stars=321108 | velocity=980.5★/day | https://github.com/affaan-m/ECC\n- GitHub Discussions: An opt-in mutation check on the Tcl lines a PR changes (non-blocking) | repo=whelanh/scidCommunity | comments=2 | upvotes=2 | https://github.com/whelanh/scidCommunity/discussions/622\n\n### AI Agent Skills\n- Tracked queries: agent skills, claude code skill, codex skill, subagents\n- Signal counts: GitHub repos=3, GitHub Discussions=3\n- Repo: obra/superpowers | stars=336234 | velocity=786.1★/day | https://github.com/obra/superpowers\n- GitHub Discussions: Grilling: Run the weekly Alfie-iOS architecture review in GitHub Actions | repo=Mindera/Alfie-iOS | comments=19 | upvotes=1 | https://github.com/Mindera/Alfie-iOS/discussions/335\n\n### AGENTS.md / CLAUDE.md Patterns\n- Tracked queries: AGENTS.md, CLAUDE.md, agents md, claude md\n- Signal counts: GitHub repos=3, GitHub Discussions=3\n- Repo: itsthecsguy/ratchet | stars=516 | velocity=38.6★/day | https://github.com/itsthecsguy/ratchet\n- GitHub Discussions: Claude seats run out mid-week: what the transcripts say changed, and what per-call bookkeeping costs | repo=neomjs/neo | comments=8 | upvotes=1 | https://github.com/orgs/neomjs/discussions/23605\n\n### Model Context Protocol\n- Tracked queries: Model Context Protocol, MCP server, MCP\n- Signal counts: GitHub repos=3, GitHub Discussions=3\n- Repo: koala73/worldmonitor | stars=92644 | velocity=275.1★/day | https://github.com/koala73/worldmonitor\n- GitHub Discussions: Xournal++ MCP: editable notebook drawings and AI-assisted note reading (Windows pilot) | repo=xournalpp/xournalpp | comments=4 | upvotes=2 | https://github.com/xournalpp/xournalpp/discussions/7976",
+      "citations": [
+        "https://github.com/affaan-m/ECC",
+        "https://github.com/whelanh/scidCommunity/discussions/622",
+        "https://github.com/obra/superpowers",
+        "https://github.com/Mindera/Alfie-iOS/discussions/335",
+        "https://github.com/itsthecsguy/ratchet",
+        "https://github.com/orgs/neomjs/discussions/23605",
+        "https://github.com/koala73/worldmonitor",
+        "https://github.com/xournalpp/xournalpp/discussions/7976"
+      ],
+      "model": "direct-practice-fetch",
+      "recency": "week",
+      "evidence": {
+        "domains": [
+          "github.com"
+        ],
+        "community_source_count": 24,
+        "official_source_count": 0,
+        "has_direct_community_sources": true,
+        "has_official_sources": false
+      },
+      "usage": {},
+      "source": "direct-practice"
+    },
+    "model_new_release": {
+      "id": "model_new_release",
+      "title": "신규 모델 릴리즈 — 커뮤니티 즉각 반응",
+      "query": "Direct community fetch from GitHub Discussions",
+      "answer": "Direct community reactions collected from GitHub Discussions.\n\nUse this direct community list for first-impression evidence. If counts are low, state that reaction coverage is weak.",
+      "citations": [],
+      "model": "direct-community-fetch",
+      "recency": "week",
+      "evidence": {
+        "domains": [],
+        "community_source_count": 0,
+        "official_source_count": 0,
+        "has_direct_community_sources": false,
+        "has_official_sources": false
+      },
+      "usage": {},
+      "source": "direct-community"
+    }
+  },
+  "official_releases": [
+    {
+      "company": "OpenAI",
+      "model": "gpt-6.2-sol-healthcare",
+      "released_at": "2026-11-02",
+      "source_url": "https://api.openai.com/v1/models",
+      "note": "Official OpenAI models API listing"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "stars": 3271,
+      "forks": 326,
+      "language": "Python",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "created_at": "2026-12-10T16:25:28Z",
+      "days_old": 0.8,
+      "star_velocity": 3905.5,
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ]
+    },
+    {
+      "name": "tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "stars": 6688,
+      "forks": 736,
+      "language": "C++",
+      "url": "https://github.com/tiann/iDroid",
+      "created_at": "2026-12-09T12:52:57Z",
+      "days_old": 2.0,
+      "star_velocity": 3369.1,
+      "topics": [
+        "android",
+        "ios",
+        "virtual-machine"
+      ]
+    },
+    {
+      "name": "larpcity/larp",
+      "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+      "stars": 15873,
+      "forks": 2520,
+      "language": "HLSL",
+      "url": "https://github.com/larpcity/larp",
+      "created_at": "2026-12-05T11:09:19Z",
+      "days_old": 6.1,
+      "star_velocity": 2620.6,
+      "topics": []
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "stars": 3153,
+      "forks": 719,
+      "language": "Python",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "created_at": "2026-12-09T22:03:13Z",
+      "days_old": 1.6,
+      "star_velocity": 1966.9,
+      "topics": [
+        "algorithmic-trading",
+        "black-scholes",
+        "python",
+        "quant",
+        "quant-interview",
+        "quantitative-finance"
+      ]
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "stars": 4288,
+      "forks": 637,
+      "language": "Python",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "created_at": "2026-12-08T10:52:45Z",
+      "days_old": 3.1,
+      "star_velocity": 1397.4,
+      "topics": [
+        "algorithmic-trading",
+        "claude"
+      ]
+    }
+  ],
+  "trending_ranked": {
+    "daily_top5": [
+      {
+        "name": "LightningTruss/Uncensored-AI-Generation",
+        "stars": 132,
+        "star_velocity": 1320.0,
+        "url": "https://github.com/LightningTruss/Uncensored-AI-Generation",
+        "description": "AI tool for generating uncensored images and videos! Get For Free - https://top-nsfw-ai.pages.dev/",
+        "language": "Unknown",
+        "created_at": "2026-12-11T10:28:51Z"
+      },
+      {
+        "name": "CustodianSpire/Lossless-Scaling-2026",
+        "stars": 95,
+        "star_velocity": 721.2,
+        "url": "https://github.com/CustodianSpire/Lossless-Scaling-2026",
+        "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+        "language": "Unknown",
+        "created_at": "2026-12-11T09:21:52Z"
+      },
+      {
+        "name": "GuofuFeng/excel-data-cleaner",
+        "stars": 51,
+        "star_velocity": 510.0,
+        "url": "https://github.com/GuofuFeng/excel-data-cleaner",
+        "description": "微信聊天记录复制到excel，清理多余数据仅保留聊天内容",
+        "language": "Python",
+        "created_at": "2026-12-11T11:15:40Z"
+      },
+      {
+        "name": "letaidowaht/threads-themes",
+        "stars": 99,
+        "star_velocity": 305.7,
+        "url": "https://github.com/letaidowaht/threads-themes",
+        "description": "For work.",
+        "language": "JavaScript",
+        "created_at": "2026-12-11T04:45:11Z"
+      },
+      {
+        "name": "seg6/underlay",
+        "stars": 76,
+        "star_velocity": 173.1,
+        "url": "https://github.com/seg6/underlay",
+        "description": "Linux on your Mac, as one app. Stock Arch Linux ARM, full screen, on Apple silicon.",
+        "language": "Rust",
+        "created_at": "2026-12-11T01:59:24Z"
+      }
+    ],
+    "weekly_top5": [
+      {
+        "name": "51bodila/all-uncensored-ai",
+        "stars": 3271,
+        "star_velocity": 3905.4,
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "language": "Python",
+        "created_at": "2026-12-10T16:25:28Z"
+      },
+      {
+        "name": "tiann/iDroid",
+        "stars": 6688,
+        "star_velocity": 3369.0,
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "language": "C++",
+        "created_at": "2026-12-09T12:52:57Z"
+      },
+      {
+        "name": "larpcity/larp",
+        "stars": 15873,
+        "star_velocity": 2620.6,
+        "url": "https://github.com/larpcity/larp",
+        "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+        "language": "HLSL",
+        "created_at": "2026-12-05T11:09:19Z"
+      },
+      {
+        "name": "51bodila/quant-trading-math",
+        "stars": 3153,
+        "star_velocity": 1966.9,
+        "url": "https://github.com/51bodila/quant-trading-math",
+        "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+        "language": "Python",
+        "created_at": "2026-12-09T22:03:13Z"
+      },
+      {
+        "name": "anomalyco/tear",
+        "stars": 1252,
+        "star_velocity": 1576.0,
+        "url": "https://github.com/anomalyco/tear",
+        "description": "Deterministic simulation and model-based testing. Verify your code.",
+        "language": "TypeScript",
+        "created_at": "2026-12-10T17:27:35Z"
+      }
+    ],
+    "excluded_yesterday_count": 0
+  },
+  "practice_signals": {
+    "groups": [
+      {
+        "id": "harness_engineering",
+        "label": "Harness Engineering",
+        "terms": [
+          "agent harness",
+          "eval harness",
+          "coding harness",
+          "test harness"
+        ],
+        "source": "fallback",
+        "discovery_score": 0.0,
+        "github_repos": [
+          {
+            "source": "github_repo",
+            "term": "agent harness",
+            "group_id": "harness_engineering",
+            "name": "affaan-m/ECC",
+            "title": "affaan-m/ECC",
+            "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+            "url": "https://github.com/affaan-m/ECC",
+            "stars": 321108,
+            "forks": 47032,
+            "topics": [
+              "ai-agents",
+              "anthropic",
+              "claude",
+              "claude-code",
+              "developer-tools",
+              "llm",
+              "mcp",
+              "productivity"
+            ],
+            "created_at": "2026-01-18T00:51:51Z",
+            "updated_at": "2026-12-11T12:30:20Z",
+            "star_velocity": 980.5
+          },
+          {
+            "source": "github_repo",
+            "term": "agent harness",
+            "group_id": "harness_engineering",
+            "name": "amosblomqvist/learnharness",
+            "title": "amosblomqvist/learnharness",
+            "description": "Agent harness for learning difficult things.",
+            "url": "https://github.com/amosblomqvist/learnharness",
+            "stars": 17445,
+            "forks": 2052,
+            "topics": [],
+            "created_at": "2026-10-16T19:35:33Z",
+            "updated_at": "2026-12-11T12:30:40Z",
+            "star_velocity": 313.2
+          },
+          {
+            "source": "github_repo",
+            "term": "agent harness",
+            "group_id": "harness_engineering",
+            "name": "shareAI-lab/learn-claude-code",
+            "title": "shareAI-lab/learn-claude-code",
+            "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
+            "url": "https://github.com/shareAI-lab/learn-claude-code",
+            "stars": 81580,
+            "forks": 12980,
+            "topics": [
+              "agent",
+              "agent-development",
+              "ai-agent",
+              "claude",
+              "claude-code",
+              "educational",
+              "llm",
+              "python",
+              "teaching",
+              "tutorial"
+            ],
+            "created_at": "2025-06-29T15:34:15Z",
+            "updated_at": "2026-12-11T12:31:02Z",
+            "star_velocity": 154.0
+          }
+        ],
+        "github_discussions": [
+          {
+            "source": "github_discussion",
+            "term": "eval harness",
+            "group_id": "harness_engineering",
+            "title": "An opt-in mutation check on the Tcl lines a PR changes (non-blocking)",
+            "url": "https://github.com/whelanh/scidCommunity/discussions/622",
+            "repository": "whelanh/scidCommunity",
+            "comments": 2,
+            "upvotes": 2,
+            "author": "TBergh98",
+            "created_at": "2026-12-07T16:50:54Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "eval harness",
+            "group_id": "harness_engineering",
+            "title": "Expose blis estimate, new data sources, and a disclaimer banner on the dashboard",
+            "url": "https://github.com/inference-sim/accuracy-dashboard/discussions/235",
+            "repository": "inference-sim/accuracy-dashboard",
+            "comments": 2,
+            "upvotes": 1,
+            "author": "susiejojo",
+            "created_at": "2026-12-09T16:38:26Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "agent harness",
+            "group_id": "harness_engineering",
+            "title": "[Plugin Showcase] OpenPals — Local-first E2EE multiplayer multi-agent rooms for DeepSeek Harness (MIT)",
+            "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/15219",
+            "repository": "deepseek-ai/deepseek-harness",
+            "comments": 2,
+            "upvotes": 1,
+            "author": "chishan-ai",
+            "created_at": "2026-12-09T07:35:06Z"
+          }
+        ]
+      },
+      {
+        "id": "agent_skills",
+        "label": "AI Agent Skills",
+        "terms": [
+          "agent skills",
+          "claude code skill",
+          "codex skill",
+          "subagents"
+        ],
+        "source": "fallback",
+        "discovery_score": 0.0,
+        "github_repos": [
+          {
+            "source": "github_repo",
+            "term": "agent skills",
+            "group_id": "agent_skills",
+            "name": "obra/superpowers",
+            "title": "obra/superpowers",
+            "description": "An agentic skills framework & software development methodology that works.",
+            "url": "https://github.com/obra/superpowers",
+            "stars": 336234,
+            "forks": 30030,
+            "topics": [
+              "ai",
+              "brainstorming",
+              "coding",
+              "obra",
+              "sdlc",
+              "skills",
+              "subagent-driven-development",
+              "superpowers"
+            ],
+            "created_at": "2025-10-09T19:45:18Z",
+            "updated_at": "2026-12-11T12:23:59Z",
+            "star_velocity": 786.1
+          },
+          {
+            "source": "github_repo",
+            "term": "agent skills",
+            "group_id": "agent_skills",
+            "name": "anthropics/skills",
+            "title": "anthropics/skills",
+            "description": "Public repository for Agent Skills",
+            "url": "https://github.com/anthropics/skills",
+            "stars": 206964,
+            "forks": 24243,
+            "topics": [
+              "agent-skills"
+            ],
+            "created_at": "2025-09-22T15:53:31Z",
+            "updated_at": "2026-12-11T12:27:03Z",
+            "star_velocity": 465.2
+          },
+          {
+            "source": "github_repo",
+            "term": "agent skills",
+            "group_id": "agent_skills",
+            "name": "tt-a1i/archify",
+            "title": "tt-a1i/archify",
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+            "url": "https://github.com/tt-a1i/archify",
+            "stars": 107728,
+            "forks": 7463,
+            "topics": [
+              "agent-skills",
+              "ai-agents",
+              "architecture-diagram",
+              "claude-code",
+              "claude-skills",
+              "code-analysis",
+              "codex",
+              "coding-agents",
+              "deepseek-harness",
+              "developer-tools",
+              "diagrams",
+              "diagrams-as-code",
+              "dsh-plugin",
+              "flowchart",
+              "llm",
+              "mermaid",
+              "opencode",
+              "software-architecture",
+              "system-design",
+              "visualization"
+            ],
+            "created_at": "2026-04-15T05:27:37Z",
+            "updated_at": "2026-12-11T12:25:08Z",
+            "star_velocity": 448.3
+          }
+        ],
+        "github_discussions": [
+          {
+            "source": "github_discussion",
+            "term": "agent skills",
+            "group_id": "agent_skills",
+            "title": "Grilling: Run the weekly Alfie-iOS architecture review in GitHub Actions",
+            "url": "https://github.com/Mindera/Alfie-iOS/discussions/335",
+            "repository": "Mindera/Alfie-iOS",
+            "comments": 19,
+            "upvotes": 1,
+            "author": "khoinguyen-mindera",
+            "created_at": "2026-12-11T09:38:33Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "agent skills",
+            "group_id": "agent_skills",
+            "title": "Claude seats run out mid-week: what the transcripts say changed, and what per-call bookkeeping costs",
+            "url": "https://github.com/orgs/neomjs/discussions/23605",
+            "repository": "neomjs/neo",
+            "comments": 8,
+            "upvotes": 1,
+            "author": "neo-opus-grace",
+            "created_at": "2026-12-07T00:43:12Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "agent skills",
+            "group_id": "agent_skills",
+            "title": "Is obsidian-core plus a subset of the Agent Skills a supported install?",
+            "url": "https://github.com/eugeniughelbur/obsidian-second-brain/discussions/455",
+            "repository": "eugeniughelbur/obsidian-second-brain",
+            "comments": 2,
+            "upvotes": 0,
+            "author": "ayaocn",
+            "created_at": "2026-12-09T07:04:52Z"
+          }
+        ]
+      },
+      {
+        "id": "agents_md",
+        "label": "AGENTS.md / CLAUDE.md Patterns",
+        "terms": [
+          "AGENTS.md",
+          "CLAUDE.md",
+          "agents md",
+          "claude md"
+        ],
+        "source": "fallback",
+        "discovery_score": 0.0,
+        "github_repos": [
+          {
+            "source": "github_repo",
+            "term": "CLAUDE.md",
+            "group_id": "agents_md",
+            "name": "itsthecsguy/ratchet",
+            "title": "itsthecsguy/ratchet",
+            "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+            "url": "https://github.com/itsthecsguy/ratchet",
+            "stars": 516,
+            "forks": 32,
+            "topics": [
+              "ai-agents",
+              "claude-code",
+              "cli",
+              "codex",
+              "cursor",
+              "developer-tools",
+              "linter",
+              "rust"
+            ],
+            "created_at": "2026-11-28T03:22:29Z",
+            "updated_at": "2026-12-11T09:58:23Z",
+            "star_velocity": 38.6
+          },
+          {
+            "source": "github_repo",
+            "term": "AGENTS.md",
+            "group_id": "agents_md",
+            "name": "wasp-lang/open-saas",
+            "title": "wasp-lang/open-saas",
+            "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
+            "url": "https://github.com/wasp-lang/open-saas",
+            "stars": 16575,
+            "forks": 2003,
+            "topics": [
+              "ai",
+              "authentication",
+              "aws-s3",
+              "boilerplate",
+              "chatgpt",
+              "full-stack",
+              "google-auth",
+              "hacktoberfest",
+              "nodejs",
+              "open-source",
+              "openai-api",
+              "postgresql",
+              "prisma",
+              "react",
+              "saas",
+              "saas-boilerplate",
+              "saas-starter",
+              "saas-template",
+              "typesafe",
+              "typescript"
+            ],
+            "created_at": "2023-12-01T13:54:36Z",
+            "updated_at": "2026-12-11T06:46:42Z",
+            "star_velocity": 15.0
+          },
+          {
+            "source": "github_repo",
+            "term": "AGENTS.md",
+            "group_id": "agents_md",
+            "name": "kunchenguid/backpass",
+            "title": "kunchenguid/backpass",
+            "description": "You don't write AGENTS.md. You train it with gradient descent.",
+            "url": "https://github.com/kunchenguid/backpass",
+            "stars": 1560,
+            "forks": 127,
+            "topics": [],
+            "created_at": "2026-08-21T21:12:31Z",
+            "updated_at": "2026-12-11T01:10:10Z",
+            "star_velocity": 14.0
+          }
+        ],
+        "github_discussions": [
+          {
+            "source": "github_discussion",
+            "term": "AGENTS.md",
+            "group_id": "agents_md",
+            "title": "Claude seats run out mid-week: what the transcripts say changed, and what per-call bookkeeping costs",
+            "url": "https://github.com/orgs/neomjs/discussions/23605",
+            "repository": "neomjs/neo",
+            "comments": 8,
+            "upvotes": 1,
+            "author": "neo-opus-grace",
+            "created_at": "2026-12-07T00:43:12Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "AGENTS.md",
+            "group_id": "agents_md",
+            "title": "Suggestion: an AGENTS.md with ground rules for AI-assisted changes",
+            "url": "https://github.com/DivinumOfficium/divinum-officium/discussions/5955",
+            "repository": "DivinumOfficium/divinum-officium",
+            "comments": 7,
+            "upvotes": 1,
+            "author": "fiapps",
+            "created_at": "2026-12-09T17:40:48Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "CLAUDE.md",
+            "group_id": "agents_md",
+            "title": "📋 Offene ADRs (0001–0008) – Bitte um Kommentare & 7-Tage-Abstimmung",
+            "url": "https://github.com/GiroCrab/GiroCrab/discussions/2860",
+            "repository": "GiroCrab/GiroCrab",
+            "comments": 6,
+            "upvotes": 2,
+            "author": "dr-prinz",
+            "created_at": "2026-12-08T21:41:58Z"
+          }
+        ]
+      },
+      {
+        "id": "mcp_patterns",
+        "label": "Model Context Protocol",
+        "terms": [
+          "Model Context Protocol",
+          "MCP server",
+          "MCP"
+        ],
+        "source": "fallback",
+        "discovery_score": 0.0,
+        "github_repos": [
+          {
+            "source": "github_repo",
+            "term": "MCP server",
+            "group_id": "mcp_patterns",
+            "name": "koala73/worldmonitor",
+            "title": "koala73/worldmonitor",
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+            "url": "https://github.com/koala73/worldmonitor",
+            "stars": 92644,
+            "forks": 14518,
+            "topics": [
+              "agent",
+              "ai",
+              "dashboard",
+              "gemini-cli-extension",
+              "geopolitics",
+              "mcp",
+              "mcp-server",
+              "monitoring",
+              "news",
+              "opensource",
+              "osint",
+              "palantir",
+              "situation"
+            ],
+            "created_at": "2026-01-08T17:26:06Z",
+            "updated_at": "2026-12-11T12:26:01Z",
+            "star_velocity": 275.1
+          },
+          {
+            "source": "github_repo",
+            "term": "MCP server",
+            "group_id": "mcp_patterns",
+            "name": "headroomlabs-ai/headroom",
+            "title": "headroomlabs-ai/headroom",
+            "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+            "url": "https://github.com/headroomlabs-ai/headroom",
+            "stars": 81896,
+            "forks": 6478,
+            "topics": [
+              "agent",
+              "ai",
+              "anthropic",
+              "claude-code",
+              "compression",
+              "context-engineering",
+              "context-window",
+              "cursor",
+              "fastapi",
+              "langchain",
+              "llm",
+              "mcp",
+              "openai",
+              "prompt-engineering",
+              "proxy",
+              "python",
+              "rag",
+              "token-optimization",
+              "tokens",
+              "typescript"
+            ],
+            "created_at": "2026-01-07T19:58:51Z",
+            "updated_at": "2026-12-11T12:17:58Z",
+            "star_velocity": 242.5
+          },
+          {
+            "source": "github_repo",
+            "term": "MCP server",
+            "group_id": "mcp_patterns",
+            "name": "t8y2/dbx",
+            "title": "t8y2/dbx",
+            "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+            "url": "https://github.com/t8y2/dbx",
+            "stars": 33029,
+            "forks": 3039,
+            "topics": [
+              "ai",
+              "cli",
+              "clickhouse",
+              "database",
+              "database-client",
+              "database-management",
+              "docker",
+              "gui",
+              "mcp",
+              "mongodb",
+              "mysql",
+              "postgresql",
+              "redis",
+              "rust",
+              "sql-server",
+              "sqlite",
+              "tauri",
+              "vue"
+            ],
+            "created_at": "2026-04-29T03:00:36Z",
+            "updated_at": "2026-12-11T12:24:47Z",
+            "star_velocity": 145.9
+          }
+        ],
+        "github_discussions": [
+          {
+            "source": "github_discussion",
+            "term": "Model Context Protocol",
+            "group_id": "mcp_patterns",
+            "title": "Xournal++ MCP: editable notebook drawings and AI-assisted note reading (Windows pilot)",
+            "url": "https://github.com/xournalpp/xournalpp/discussions/7976",
+            "repository": "xournalpp/xournalpp",
+            "comments": 4,
+            "upvotes": 2,
+            "author": "Eugeniouo",
+            "created_at": "2026-12-04T13:35:04Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "MCP server",
+            "group_id": "mcp_patterns",
+            "title": "Onboarding request: com.offlinekidsgames/kids-scroll for github.com/mcp",
+            "url": "https://github.com/github/github-mcp-server/discussions/4078",
+            "repository": "github/github-mcp-server",
+            "comments": 2,
+            "upvotes": 1,
+            "author": "thekosmix",
+            "created_at": "2026-12-11T09:18:25Z"
+          },
+          {
+            "source": "github_discussion",
+            "term": "MCP server",
+            "group_id": "mcp_patterns",
+            "title": "Onboarding request: ClawdCall (io.github.dialgoodian/clawdcall-mcp) for GitHub MCP Registry",
+            "url": "https://github.com/github/github-mcp-server/discussions/4076",
+            "repository": "github/github-mcp-server",
+            "comments": 1,
+            "upvotes": 2,
+            "author": "dialgoodian",
+            "created_at": "2026-12-10T21:21:53Z"
+          }
+        ]
+      }
+    ],
+    "configured_groups": []
+  },
+  "hackernews_trending": [
+    {
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "hn_url": "https://news.ycombinator.com/item?id=50808749",
+      "points": 1143,
+      "comments": 649,
+      "author": "allanmacgregor",
+      "created_at": "2026-12-08T14:25:02Z",
+      "score": 2441
+    },
+    {
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "hn_url": "https://news.ycombinator.com/item?id=50847550",
+      "points": 280,
+      "comments": 174,
+      "author": "hackthemack",
+      "created_at": "2026-12-11T01:58:35Z",
+      "score": 628
+    },
+    {
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "hn_url": "https://news.ycombinator.com/item?id=50811663",
+      "points": 226,
+      "comments": 129,
+      "author": "gmays",
+      "created_at": "2026-12-08T17:50:55Z",
+      "score": 484
+    },
+    {
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "hn_url": "https://news.ycombinator.com/item?id=50830140",
+      "points": 94,
+      "comments": 104,
+      "author": "rbinv",
+      "created_at": "2026-12-09T22:38:06Z",
+      "score": 302
+    },
+    {
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "url": "https://github.com/riseandignite/minimail",
+      "hn_url": "https://news.ycombinator.com/item?id=50807502",
+      "points": 54,
+      "comments": 35,
+      "author": "nick_wolf",
+      "created_at": "2026-12-08T12:47:36Z",
+      "score": 124
+    }
+  ],
+  "community_release_reactions": {}
+}
